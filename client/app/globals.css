@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    "Inter",
+    "Segoe UI Variable",
+    "SF Pro Text",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+
+.content-font {
+  font-family:
+    "Inter",
+    "Segoe UI Variable",
+    "SF Pro Text",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  letter-spacing: 0.005em;
+}
+
+.markdown :is(h1, h2, h3, h4) {
+  color: #f5f5f5;
+  margin-top: 1.2em;
+  margin-bottom: 0.6em;
+}
+
+.markdown p {
+  margin: 0.4em 0;
+}
+
+.markdown a {
+  color: #e5e5e5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.markdown a.citation-link {
+  background: #141414;
+  border: 1px solid #2b2b2b;
+  border-radius: 999px;
+  padding: 1px 6px;
+  font-size: 0.8em;
+  text-decoration: none;
+  color: #f5f5f5;
+}
+
+.markdown pre {
+  background: #0b0b0b;
+  border: 1px solid #1f1f1f;
+  border-radius: 16px;
+  padding: 16px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.markdown code {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+.markdown :not(pre) > code {
+  background: #141414;
+  border: 1px solid #1f1f1f;
+  border-radius: 8px;
+  padding: 2px 6px;
+  font-size: 0.85em;
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.9em;
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid #1f1f1f;
+  padding: 8px 10px;
+}
+
+.markdown blockquote {
+  border-left: 2px solid #262626;
+  padding-left: 12px;
+  color: #bcbcbc;
+  margin: 8px 0;
+}
